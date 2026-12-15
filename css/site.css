@@ -665,3 +665,5 @@ a[href^="mailto"]{overflow-wrap:anywhere;word-break:break-word}
 .give-slot .donate-box p{color:var(--muted);font-size:15px}
 /* Home logo strip: every logo gets about the same visual size (widths set in index.html) */
 @media (max-width:600px){.logo-strip{gap:26px 32px}.logo-strip img{--k:.82}}
+/* Home: second student story (text left, video right); on phones the video comes first */
+@media (max-width:900px){.split-rev .split-video{order:-1}}
